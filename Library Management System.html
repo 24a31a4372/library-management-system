@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Library Management System</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f4f6f9;
+    }
+
+    header {
+        background: #2c3e50;
+        color: white;
+        padding: 15px;
+        text-align: center;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    .container {
+        width: 90%;
+        margin: 20px auto;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+        margin-top: 0;
+        color: #2c3e50;
+    }
+
+    input, select, button {
+        padding: 10px;
+        margin: 5px 0;
+        width: 100%;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        font-size: 14px;
+    }
+
+    button {
+        background: #3498db;
+        color: white;
+        border: none;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #2980b9;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+    }
+
+    table, th, td {
+        border: 1px solid #ddd;
+    }
+
+    th {
+        background: #2c3e50;
+        color: white;
+        padding: 10px;
+    }
+
+    td {
+        padding: 10px;
+        text-align: center;
+    }
+
+    .search-box {
+        display: flex;
+        gap: 10px;
+    }
+
+    .search-box input {
+        flex: 1;
+    }
+
+    .stats {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+    }
+
+    .stat-box {
+        flex: 1;
+        background: #3498db;
+        color: white;
+        padding: 20px;
+        text-align: center;
+        border-radius: 8px;
+    }
+
+    @media (max-width: 768px) {
+        .stats {
+            flex-direction: column;
+        }
+    }
+</style>
+
+</head>
+<body>
+
+<header>
+    📚 Library Management System
+</header>
+
+<div class="container">
+
+    <!-- Dashboard Stats -->
+    <div class="card">
+        <h2>Dashboard</h2>
+        <div class="stats">
+            <div class="stat-box">
+                <h3>120</h3>
+                <p>Total Books</p>
+            </div>
+            <div class="stat-box">
+                <h3>45</h3>
+                <p>Issued Books</p>
+            </div>
+            <div class="stat-box">
+                <h3>75</h3>
+                <p>Available Books</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Book Form -->
+    <div class="card">
+        <h2>Add New Book</h2>
+        <form>
+            <input type="text" placeholder="Book Title" required>
+            <input type="text" placeholder="Author Name" required>
+            <input type="text" placeholder="ISBN Number" required>
+            <select>
+                <option>Select Category</option>
+                <option>Science</option>
+                <option>Technology</option>
+                <option>Mathematics</option>
+                <option>Literature</option>
+            </select>
+            <button type="submit">Add Book</button>
+        </form>
+    </div>
+
+    <!-- Search Books -->
+    <div class="card">
+        <h2>Search Books</h2>
+        <div class="search-box">
+            <input type="text" placeholder="Search by Title or Author">
+            <button>Search</button>
+        </div>
+    </div>
+
+    <!-- Book List -->
+    <div class="card">
+        <h2>Book List</h2>
+        <table>
+            <tr>
+                <th>Book ID</th>
+                <th>Title</th>
+                <th>Author</th>
+                <th>ISBN</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Introduction to Programming</td>
+                <td>John Smith</td>
+                <td>123456789</td>
+                <td>Available</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Advanced Mathematics</td>
+                <td>Mary Johnson</td>
+                <td>987654321</td>
+                <td>Issued</td>
+            </tr>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>
